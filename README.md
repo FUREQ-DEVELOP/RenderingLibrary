@@ -35,7 +35,9 @@ SDK の配布準備中です。現時点でリリース資産はありません�
 
 ## ライセンス
 
-未決定。
+[ATMERA Proprietary Use License 1.0](LICENSE)。利用時のクレジット表記が必須です。再配布・改変・ATMERA を含む製品の配布には FUREQ-DEVELOP の事前の明示的な書面許可が必要です。
+
+必須クレジット: `ATMERA (c) 2026 FUREQ-DEVELOP. Used under license.`
 
 ## 利用方法
 
