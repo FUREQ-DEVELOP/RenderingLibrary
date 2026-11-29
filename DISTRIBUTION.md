@@ -4,4 +4,6 @@
 
 完成した SDK は GitHub Releases の資産として配布します。資産には利用者がリンクまたは実行するライブラリ、バックエンド DLL、必要な公開ヘッダー、利用手順、チェックサム、[ATMERA ライセンス](LICENSE)を含めます。クレジット表記付きの完成済みアプリ・ゲームには、未改変の ATMERA 実行 DLL を一体として同梱できます。SDK・エンジン本体の単体再配布や改変は書面許可制です。ヘッダーは SDK 利用のための成果物であり、このリポジトリの編集可能なソースツリーには配置しません。公開前に Workspace の Visual Studio ソリューションで Release ビルドとテストを通し、バージョン、対象アーキテクチャ、依存ランタイム、ライセンス、チェックサムを確認します。Microsoft 製 DXC DLL は ATMERA のライセンス対象外であり、この SDK 資産には含めません。
 
+[v0.1.0 Preview](https://github.com/FUREQ-DEVELOP/RenderingLibrary/releases/tag/v0.1.0) は最初の配布候補です。Release|x64 のビルド・回帰テストに合格した Workspace コミットを `manifest.json` に記録し、公開後にダウンロードした ZIP と `.sha256` の一致も確認しました。D3D12 のランタイム HLSL コンパイルには、利用者が Microsoft の条件に従って DXC DLL を別途用意する必要があります。
+
 モジュール配布では `module-<id>-v<major>.<minor>.<patch>` タグと `<id>-<version>-win-x64.dll` / 同名の `.sha256` 資産を使います。これらは Workspace の `Tools/SearchModules.ps1` と `Tools/DownloadModule.ps1` が参照する形式です。現時点でモジュールリリースはありません。

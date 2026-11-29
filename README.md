@@ -31,7 +31,7 @@ Rendering-Team
 
 ## 開発状況
 
-SDK の配布準備中です。現時点でリリース資産はありません。ビルド可能な実装ソースはこのリポジトリに置きません。配布形式と公開条件は [配布方針](DISTRIBUTION.md) を参照してください。
+[ATMERA SDK v0.1.0 Preview](https://github.com/FUREQ-DEVELOP/RenderingLibrary/releases/tag/v0.1.0) を公開しています。ビルド可能な実装ソースはこのリポジトリに置きません。配布形式と公開条件は [配布方針](DISTRIBUTION.md) を参照してください。
 
 ## ライセンス
 
