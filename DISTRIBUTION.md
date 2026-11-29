@@ -7,3 +7,5 @@
 [v0.1.0 Preview](https://github.com/FUREQ-DEVELOP/RenderingLibrary/releases/tag/v0.1.0) は最初の配布候補です。Release|x64 のビルド・回帰テストに合格した Workspace コミットを `manifest.json` に記録し、公開後にダウンロードした ZIP と `.sha256` の一致も確認しました。D3D12 のランタイム HLSL コンパイルには、利用者が Microsoft の条件に従って DXC DLL を別途用意する必要があります。
 
 モジュール配布では `module-<id>-v<major>.<minor>.<patch>` タグと `<id>-<version>-win-x64.dll` / 同名の `.sha256` 資産を使います。これらは Workspace の `Tools/SearchModules.ps1` と `Tools/DownloadModule.ps1` が参照する形式です。現時点でモジュールリリースはありません。
+
+配布ZIPの `examples/PackagedSdk` は外部アプリ向けの利用例です。ライセンス第2節の限定例外に従い、完成済みアプリ・ゲームの開発に向けて例のコードを編集できます。ATMERA のヘッダー・ライブラリ・DLL の改変許可ではありません。
