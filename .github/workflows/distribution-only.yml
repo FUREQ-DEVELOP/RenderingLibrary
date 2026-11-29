@@ -12,6 +12,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Require license
+        run: test -f LICENSE
       - name: Reject implementation and build projects
         shell: bash
         run: |
